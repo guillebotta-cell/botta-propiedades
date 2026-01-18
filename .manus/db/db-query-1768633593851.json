@@ -1,0 +1,105 @@
+{
+  "query": "SELECT id, title, propertyType FROM properties ORDER BY id;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 46iK5oLCpCVprLX.a0a0292055b1 --database AGYtbNzECHHh6JRdtHsFoA --execute SELECT id, title, propertyType FROM properties ORDER BY id;",
+  "rows": [
+    {
+      "id": "30003",
+      "title": "Pent House Terraza con Parrillero a metros de Suarez",
+      "propertyType": "apartamento"
+    },
+    {
+      "id": "30005",
+      "title": "Apartamento en Town Park con Gran Patio y Garage",
+      "propertyType": "apartamento"
+    },
+    {
+      "id": "60001",
+      "title": "Venta de Casa con 4 Dormitorios, 2 baños",
+      "propertyType": "casa"
+    },
+    {
+      "id": "60002",
+      "title": "Alquiler de Apartamento en Barrio Sur de 2 Dormitorios",
+      "propertyType": "apartamento"
+    },
+    {
+      "id": "60004",
+      "title": "Venta De 2 Apartamentos En Barrio Sur - 8% De Renta ( Inversores ) Padrón Único",
+      "propertyType": "apartamento"
+    },
+    {
+      "id": "60005",
+      "title": "CASA FEA",
+      "propertyType": "casa"
+    },
+    {
+      "id": "60006",
+      "title": "Casa Moderna en Carrasco",
+      "propertyType": "casa"
+    },
+    {
+      "id": "60007",
+      "title": "Apartamento Pocitos",
+      "propertyType": "apartamento"
+    },
+    {
+      "id": "60008",
+      "title": "Terreno en Punta del Este",
+      "propertyType": "terreno"
+    },
+    {
+      "id": "60009",
+      "title": "Apartamento Centro",
+      "propertyType": "apartamento"
+    },
+    {
+      "id": "60010",
+      "title": "Casa en Malvín",
+      "propertyType": "casa"
+    },
+    {
+      "id": "60011",
+      "title": "Oficina en Ciudad Vieja",
+      "propertyType": "oficina"
+    },
+    {
+      "id": "60012",
+      "title": "Edificio Sunset Tower",
+      "propertyType": "apartamento"
+    },
+    {
+      "id": "60013",
+      "title": "Barrio Privado Los Olivos",
+      "propertyType": "casa"
+    },
+    {
+      "id": "60014",
+      "title": "Apartamento Playa Brava",
+      "propertyType": "apartamento"
+    },
+    {
+      "id": "60015",
+      "title": "SS",
+      "propertyType": "casa"
+    },
+    {
+      "id": "60016",
+      "title": "qq",
+      "propertyType": "oficina"
+    },
+    {
+      "id": "60017",
+      "title": "Alquiler De Chacra Con Hermosa Casa En Canelón Chico Con Piscina",
+      "propertyType": "chacra"
+    },
+    {
+      "id": "60018",
+      "title": "Chacra en Canelones con Casa Principal",
+      "propertyType": "chacra"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\ttitle\tpropertyType\n30003\tPent House Terraza con Parrillero a metros de Suarez\tapartamento\n30005\tApartamento en Town Park con Gran Patio y Garage\tapartamento\n60001\tVenta de Casa con 4 Dormitorios, 2 baños\tcasa\n60002\tAlquiler de Apartamento en Barrio Sur de 2 Dormitorios\tapartamento\n60004\tVenta De 2 Apartamentos En Barrio Sur - 8% De Renta ( Inversores ) Padrón Único\tapartamento\n60005\tCASA FEA\tcasa\n60006\tCasa Moderna en Carrasco\tcasa\n60007\tApartamento Pocitos\tapartamento\n60008\tTerreno en Punta del Este\tterreno\n60009\tApartamento Centro\tapartamento\n60010\tCasa en Malvín\tcasa\n60011\tOficina en Ciudad Vieja\toficina\n60012\tEdificio Sunset Tower\tapartamento\n60013\tBarrio Privado Los Olivos\tcasa\n60014\tApartamento Playa Brava\tapartamento\n60015\tSS\tcasa\n60016\tqq\toficina\n60017\tAlquiler De Chacra Con Hermosa Casa En Canelón Chico Con Piscina\tchacra\n60018\tChacra en Canelones con Casa Principal\tchacra\n",
+  "stderr": "",
+  "execution_time_ms": 63
+}

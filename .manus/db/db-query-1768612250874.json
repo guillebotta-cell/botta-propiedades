@@ -1,0 +1,13 @@
+{
+  "query": "SELECT images FROM properties WHERE id = 60001;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 46iK5oLCpCVprLX.a0a0292055b1 --database AGYtbNzECHHh6JRdtHsFoA --execute SELECT images FROM properties WHERE id = 60001;",
+  "rows": [
+    {
+      "images": "NULL"
+    }
+  ],
+  "messages": [],
+  "stdout": "images\nNULL\n",
+  "stderr": "",
+  "execution_time_ms": 359
+}

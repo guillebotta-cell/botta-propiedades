@@ -1,0 +1,60 @@
+{
+  "query": "SELECT id, title, images FROM properties WHERE images IS NOT NULL AND images != '[]' LIMIT 10;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 46iK5oLCpCVprLX.a0a0292055b1 --database AGYtbNzECHHh6JRdtHsFoA --execute SELECT id, title, images FROM properties WHERE images IS NOT NULL AND images != '[]' LIMIT 10;",
+  "rows": [
+    {
+      "id": "60004",
+      "title": "Venta De 2 Apartamentos En Barrio Sur - 8% De Renta ( Inversores ) Padrón Único",
+      "images": "[]"
+    },
+    {
+      "id": "60005",
+      "title": "CASA FEA",
+      "images": "[\"https://d2xsxph8kpxj0f.cloudfront.net/310519663292763311/AGYtbNzECHHh6JRdtHsFoA/properties/images/1768622492111-xu9ck9-IMG_5664.jpg\"]"
+    },
+    {
+      "id": "60006",
+      "title": "Casa Moderna en Carrasco",
+      "images": "[\"https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800\"]"
+    },
+    {
+      "id": "60007",
+      "title": "Apartamento Pocitos",
+      "images": "[\"https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800\"]"
+    },
+    {
+      "id": "60008",
+      "title": "Terreno en Punta del Este",
+      "images": "[\"https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800\"]"
+    },
+    {
+      "id": "60009",
+      "title": "Apartamento Centro",
+      "images": "[\"https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800\"]"
+    },
+    {
+      "id": "60010",
+      "title": "Casa en Malvín",
+      "images": "[\"https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800\"]"
+    },
+    {
+      "id": "60011",
+      "title": "Oficina en Ciudad Vieja",
+      "images": "[\"https://images.unsplash.com/photo-1497366216548-37526070297c?w=800\"]"
+    },
+    {
+      "id": "60012",
+      "title": "Edificio Sunset Tower",
+      "images": "[\"https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800\"]"
+    },
+    {
+      "id": "60013",
+      "title": "Barrio Privado Los Olivos",
+      "images": "[\"https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800\"]"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\ttitle\timages\n60004\tVenta De 2 Apartamentos En Barrio Sur - 8% De Renta ( Inversores ) Padrón Único\t[]\n60005\tCASA FEA\t[\"https://d2xsxph8kpxj0f.cloudfront.net/310519663292763311/AGYtbNzECHHh6JRdtHsFoA/properties/images/1768622492111-xu9ck9-IMG_5664.jpg\"]\n60006\tCasa Moderna en Carrasco\t[\"https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800\"]\n60007\tApartamento Pocitos\t[\"https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800\"]\n60008\tTerreno en Punta del Este\t[\"https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800\"]\n60009\tApartamento Centro\t[\"https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800\"]\n60010\tCasa en Malvín\t[\"https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800\"]\n60011\tOficina en Ciudad Vieja\t[\"https://images.unsplash.com/photo-1497366216548-37526070297c?w=800\"]\n60012\tEdificio Sunset Tower\t[\"https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800\"]\n60013\tBarrio Privado Los Olivos\t[\"https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800\"]\n",
+  "stderr": "",
+  "execution_time_ms": 404
+}

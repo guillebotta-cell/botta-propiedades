@@ -1,0 +1,9 @@
+{
+  "query": "INSERT INTO properties (title, description, price, currency, status, propertyType, bedrooms, bathrooms, area, city, neighborhood, address, latitude, longitude, featured, agentId, createdAt, updatedAt) VALUES ('Casa de Prueba en Venta', 'Hermosa casa de prueba con excelente ubicación. Ideal para familia. Cuenta con amplios espacios, jardín y garage.', 250000, 'USD', 'venta', 'casa', 3, 2, 180, 'Montevideo', 'Pocitos', 'Av. Brasil 2500', '-34.9103', '-56.1523', false, 1, NOW(), NOW());",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 46iK5oLCpCVprLX.a0a0292055b1 --database AGYtbNzECHHh6JRdtHsFoA --execute INSERT INTO properties (title, description, price, currency, status, propertyType, bedrooms, bathrooms, area, city, neighborhood, address, latitude, longitude, featured, agentId, createdAt, updatedAt) VALUES ('Casa de Prueba en Venta', 'Hermosa casa de prueba con excelente ubicación. Ideal para familia. Cuenta con amplios espacios, jardín y garage.', 250000, 'USD', 'venta', 'casa', 3, 2, 180, 'Montevideo', 'Pocitos', 'Av. Brasil 2500', '-34.9103', '-56.1523', false, 1, NOW(), NOW());",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 63
+}

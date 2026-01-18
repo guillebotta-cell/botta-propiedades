@@ -1,0 +1,9 @@
+{
+  "query": "INSERT INTO neighborhoods (name, cityId) VALUES \n('La Paloma', 5),\n('La Pedrera', 5),\n('Cabo Polonio', 5),\n('Punta del Diablo', 5),\n('Barra de Valizas', 5),\n('Aguas Dulces', 5),\n('Centro Rocha', 5),\n('Chuy', 5);",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 46iK5oLCpCVprLX.a0a0292055b1 --database AGYtbNzECHHh6JRdtHsFoA --execute INSERT INTO neighborhoods (name, cityId) VALUES \n('La Paloma', 5),\n('La Pedrera', 5),\n('Cabo Polonio', 5),\n('Punta del Diablo', 5),\n('Barra de Valizas', 5),\n('Aguas Dulces', 5),\n('Centro Rocha', 5),\n('Chuy', 5);",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 373
+}

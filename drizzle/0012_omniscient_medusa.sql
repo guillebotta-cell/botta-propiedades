@@ -1,0 +1,1 @@
+ALTER TABLE `properties` MODIFY COLUMN `propertyType` enum('casa','apartamento','terreno','chacra','comercial','oficina') NOT NULL;

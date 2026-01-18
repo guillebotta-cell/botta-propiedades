@@ -1,0 +1,8 @@
+{
+  "query": "INSERT INTO properties (title, description, propertyType, status, price, currency, address, city, neighborhood, bedrooms, bathrooms, area, parking, featured, createdAt, updatedAt) VALUES ('Chacra en Canelones con Casa Principal', 'Hermosa chacra de 5 hectáreas con casa principal de 3 dormitorios, galpón, pozo de agua, luz eléctrica y excelente acceso. Ideal para emprendimiento rural o casa de fin de semana. Terreno fértil con árboles frutales y huerta. A solo 30 minutos de Montevideo.', 'chacra', 'venta', 280000, 'USD', 'Ruta 5 km 32, Canelón Chico', 'Canelones', 'Canelón Chico', 3, 2, 50000, 2, true, NOW(), NOW());",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 46iK5oLCpCVprLX.a0a0292055b1 --database AGYtbNzECHHh6JRdtHsFoA --execute INSERT INTO properties (title, description, propertyType, status, price, currency, address, city, neighborhood, bedrooms, bathrooms, area, parking, featured, createdAt, updatedAt) VALUES ('Chacra en Canelones con Casa Principal', 'Hermosa chacra de 5 hectáreas con casa principal de 3 dormitorios, galpón, pozo de agua, luz eléctrica y excelente acceso. Ideal para emprendimiento rural o casa de fin de semana. Terreno fértil con árboles frutales y huerta. A solo 30 minutos de Montevideo.', 'chacra', 'venta', 280000, 'USD', 'Ruta 5 km 32, Canelón Chico', 'Canelones', 'Canelón Chico', 3, 2, 50000, 2, true, NOW(), NOW());",
+  "returncode": 1,
+  "logs": [
+    "ERROR 1364 (HY000) at line 1: Field 'agentId' doesn't have a default value"
+  ]
+}

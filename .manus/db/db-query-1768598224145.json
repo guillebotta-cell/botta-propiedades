@@ -1,0 +1,46 @@
+{
+  "query": "SELECT id, title, propertyType, status, price, currency, city FROM properties ORDER BY id;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 46iK5oLCpCVprLX.a0a0292055b1 --database AGYtbNzECHHh6JRdtHsFoA --execute SELECT id, title, propertyType, status, price, currency, city FROM properties ORDER BY id;",
+  "rows": [
+    {
+      "id": "30003",
+      "title": "Pent House Terraza con Parrillero a metros de Suarez",
+      "propertyType": "apartamento",
+      "status": "alquiler",
+      "price": "26000",
+      "currency": "UYU",
+      "city": "Montevideo"
+    },
+    {
+      "id": "30005",
+      "title": "Apartamento en Town Park con Gran Patio y Garage",
+      "propertyType": "apartamento",
+      "status": "venta",
+      "price": "185000",
+      "currency": "USD",
+      "city": "Montevideo"
+    },
+    {
+      "id": "60001",
+      "title": "Venta de Casa con 4 Dormitorios, 2 baños",
+      "propertyType": "casa",
+      "status": "venta",
+      "price": "258000",
+      "currency": "USD",
+      "city": "Montevideo"
+    },
+    {
+      "id": "60002",
+      "title": "Alquiler de Apartamento en Barrio Sur de 2 Dormitorios",
+      "propertyType": "apartamento",
+      "status": "alquiler",
+      "price": "23000",
+      "currency": "UYU",
+      "city": "Montevideo"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\ttitle\tpropertyType\tstatus\tprice\tcurrency\tcity\n30003\tPent House Terraza con Parrillero a metros de Suarez\tapartamento\talquiler\t26000\tUYU\tMontevideo\n30005\tApartamento en Town Park con Gran Patio y Garage\tapartamento\tventa\t185000\tUSD\tMontevideo\n60001\tVenta de Casa con 4 Dormitorios, 2 baños\tcasa\tventa\t258000\tUSD\tMontevideo\n60002\tAlquiler de Apartamento en Barrio Sur de 2 Dormitorios\tapartamento\talquiler\t23000\tUYU\tMontevideo\n",
+  "stderr": "",
+  "execution_time_ms": 352
+}

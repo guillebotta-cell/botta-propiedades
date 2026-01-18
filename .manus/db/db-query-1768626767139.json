@@ -1,0 +1,22 @@
+{
+  "query": "SELECT id, name FROM cities WHERE name IN ('Colonia del Sacramento', 'Rocha', 'Canelones');",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 46iK5oLCpCVprLX.a0a0292055b1 --database AGYtbNzECHHh6JRdtHsFoA --execute SELECT id, name FROM cities WHERE name IN ('Colonia del Sacramento', 'Rocha', 'Canelones');",
+  "rows": [
+    {
+      "id": "4",
+      "name": "Colonia del Sacramento"
+    },
+    {
+      "id": "5",
+      "name": "Rocha"
+    },
+    {
+      "id": "6",
+      "name": "Canelones"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\n4\tColonia del Sacramento\n5\tRocha\n6\tCanelones\n",
+  "stderr": "",
+  "execution_time_ms": 367
+}

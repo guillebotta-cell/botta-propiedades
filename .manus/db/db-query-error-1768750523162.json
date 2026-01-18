@@ -1,0 +1,8 @@
+{
+  "query": "UPDATE invitations SET expires_at = NULL WHERE expires_at IS NOT NULL;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 46iK5oLCpCVprLX.a0a0292055b1 --database AGYtbNzECHHh6JRdtHsFoA --execute UPDATE invitations SET expires_at = NULL WHERE expires_at IS NOT NULL;",
+  "returncode": 1,
+  "logs": [
+    "ERROR 1054 (42S22) at line 1: Unknown column 'expires_at' in 'where clause'"
+  ]
+}

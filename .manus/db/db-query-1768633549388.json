@@ -1,0 +1,80 @@
+{
+  "query": "SELECT id, title, propertyType FROM properties WHERE deletedAt IS NULL ORDER BY id DESC LIMIT 20;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 46iK5oLCpCVprLX.a0a0292055b1 --database AGYtbNzECHHh6JRdtHsFoA --execute SELECT id, title, propertyType FROM properties WHERE deletedAt IS NULL ORDER BY id DESC LIMIT 20;",
+  "rows": [
+    {
+      "id": "60017",
+      "title": "Alquiler De Chacra Con Hermosa Casa En Canelón Chico Con Piscina",
+      "propertyType": "chacra"
+    },
+    {
+      "id": "60016",
+      "title": "qq",
+      "propertyType": "oficina"
+    },
+    {
+      "id": "60015",
+      "title": "SS",
+      "propertyType": "casa"
+    },
+    {
+      "id": "60014",
+      "title": "Apartamento Playa Brava",
+      "propertyType": "apartamento"
+    },
+    {
+      "id": "60013",
+      "title": "Barrio Privado Los Olivos",
+      "propertyType": "casa"
+    },
+    {
+      "id": "60012",
+      "title": "Edificio Sunset Tower",
+      "propertyType": "apartamento"
+    },
+    {
+      "id": "60011",
+      "title": "Oficina en Ciudad Vieja",
+      "propertyType": "oficina"
+    },
+    {
+      "id": "60010",
+      "title": "Casa en Malvín",
+      "propertyType": "casa"
+    },
+    {
+      "id": "60009",
+      "title": "Apartamento Centro",
+      "propertyType": "apartamento"
+    },
+    {
+      "id": "60008",
+      "title": "Terreno en Punta del Este",
+      "propertyType": "terreno"
+    },
+    {
+      "id": "60007",
+      "title": "Apartamento Pocitos",
+      "propertyType": "apartamento"
+    },
+    {
+      "id": "60006",
+      "title": "Casa Moderna en Carrasco",
+      "propertyType": "casa"
+    },
+    {
+      "id": "60005",
+      "title": "CASA FEA",
+      "propertyType": "casa"
+    },
+    {
+      "id": "30003",
+      "title": "Pent House Terraza con Parrillero a metros de Suarez",
+      "propertyType": "apartamento"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\ttitle\tpropertyType\n60017\tAlquiler De Chacra Con Hermosa Casa En Canelón Chico Con Piscina\tchacra\n60016\tqq\toficina\n60015\tSS\tcasa\n60014\tApartamento Playa Brava\tapartamento\n60013\tBarrio Privado Los Olivos\tcasa\n60012\tEdificio Sunset Tower\tapartamento\n60011\tOficina en Ciudad Vieja\toficina\n60010\tCasa en Malvín\tcasa\n60009\tApartamento Centro\tapartamento\n60008\tTerreno en Punta del Este\tterreno\n60007\tApartamento Pocitos\tapartamento\n60006\tCasa Moderna en Carrasco\tcasa\n60005\tCASA FEA\tcasa\n30003\tPent House Terraza con Parrillero a metros de Suarez\tapartamento\n",
+  "stderr": "",
+  "execution_time_ms": 60
+}

@@ -1,0 +1,8 @@
+{
+  "query": "INSERT INTO properties (title, description, price, currency, status, type, bedrooms, bathrooms, area, city, neighborhood, address, latitude, longitude, featured, whatsapp, created_at, updated_at) VALUES ('Casa de Prueba en Venta', 'Hermosa casa de prueba con excelente ubicación. Ideal para familia. Cuenta con amplios espacios, jardín y garage.', 250000, 'USD', 'venta', 'casa', 3, 2, 180, 'Montevideo', 'Pocitos', 'Av. Brasil 2500', -34.9103, -56.1523, false, '+59891660492', NOW(), NOW());",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 46iK5oLCpCVprLX.a0a0292055b1 --database AGYtbNzECHHh6JRdtHsFoA --execute INSERT INTO properties (title, description, price, currency, status, type, bedrooms, bathrooms, area, city, neighborhood, address, latitude, longitude, featured, whatsapp, created_at, updated_at) VALUES ('Casa de Prueba en Venta', 'Hermosa casa de prueba con excelente ubicación. Ideal para familia. Cuenta con amplios espacios, jardín y garage.', 250000, 'USD', 'venta', 'casa', 3, 2, 180, 'Montevideo', 'Pocitos', 'Av. Brasil 2500', -34.9103, -56.1523, false, '+59891660492', NOW(), NOW());",
+  "returncode": 1,
+  "logs": [
+    "ERROR 1054 (42S22) at line 1: Unknown column 'type' in 'field list'"
+  ]
+}

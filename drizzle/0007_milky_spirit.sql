@@ -1,0 +1,1 @@
+ALTER TABLE `properties` MODIFY COLUMN `status` enum('venta','alquiler','alquiler_temporal','proyecto','vendido','alquilado') NOT NULL DEFAULT 'venta';

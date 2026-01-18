@@ -1,0 +1,30 @@
+{
+  "query": "SELECT id, title, SUBSTRING(images, 1, 300) as images_preview FROM properties LIMIT 5;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 46iK5oLCpCVprLX.a0a0292055b1 --database AGYtbNzECHHh6JRdtHsFoA --execute SELECT id, title, SUBSTRING(images, 1, 300) as images_preview FROM properties LIMIT 5;",
+  "rows": [
+    {
+      "id": "30003",
+      "title": "Pent House Terraza con Parrillero a metros de Suarez",
+      "images_preview": "NULL"
+    },
+    {
+      "id": "30005",
+      "title": "Apartamento en Town Park con Gran Patio y Garage",
+      "images_preview": "NULL"
+    },
+    {
+      "id": "60001",
+      "title": "Venta de Casa con 4 Dormitorios, 2 baños",
+      "images_preview": "NULL"
+    },
+    {
+      "id": "60002",
+      "title": "Alquiler de Apartamento en Barrio Sur de 2 Dormitorios",
+      "images_preview": "NULL"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\ttitle\timages_preview\n30003\tPent House Terraza con Parrillero a metros de Suarez\tNULL\n30005\tApartamento en Town Park con Gran Patio y Garage\tNULL\n60001\tVenta de Casa con 4 Dormitorios, 2 baños\tNULL\n60002\tAlquiler de Apartamento en Barrio Sur de 2 Dormitorios\tNULL\n",
+  "stderr": "",
+  "execution_time_ms": 376
+}

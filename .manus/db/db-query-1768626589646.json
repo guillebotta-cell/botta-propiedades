@@ -1,0 +1,22 @@
+{
+  "query": "SELECT c.name as ciudad, COUNT(n.id) as barrios FROM cities c LEFT JOIN neighborhoods n ON c.id = n.cityId GROUP BY c.id, c.name;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 46iK5oLCpCVprLX.a0a0292055b1 --database AGYtbNzECHHh6JRdtHsFoA --execute SELECT c.name as ciudad, COUNT(n.id) as barrios FROM cities c LEFT JOIN neighborhoods n ON c.id = n.cityId GROUP BY c.id, c.name;",
+  "rows": [
+    {
+      "ciudad": "Maldonado",
+      "barrios": "8"
+    },
+    {
+      "ciudad": "Punta del Este",
+      "barrios": "10"
+    },
+    {
+      "ciudad": "Montevideo",
+      "barrios": "15"
+    }
+  ],
+  "messages": [],
+  "stdout": "ciudad\tbarrios\nMaldonado\t8\nPunta del Este\t10\nMontevideo\t15\n",
+  "stderr": "",
+  "execution_time_ms": 356
+}

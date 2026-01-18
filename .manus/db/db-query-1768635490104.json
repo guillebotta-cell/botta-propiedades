@@ -1,0 +1,60 @@
+{
+  "query": "SELECT id, title, whatsappNumber FROM properties WHERE whatsappNumber IS NOT NULL AND whatsappNumber != '' LIMIT 10;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 46iK5oLCpCVprLX.a0a0292055b1 --database AGYtbNzECHHh6JRdtHsFoA --execute SELECT id, title, whatsappNumber FROM properties WHERE whatsappNumber IS NOT NULL AND whatsappNumber != '' LIMIT 10;",
+  "rows": [
+    {
+      "id": "30003",
+      "title": "Pent House Terraza con Parrillero a metros de Suarez",
+      "whatsappNumber": "+59891660492"
+    },
+    {
+      "id": "30005",
+      "title": "Apartamento en Town Park con Gran Patio y Garage",
+      "whatsappNumber": "+59891660492"
+    },
+    {
+      "id": "60001",
+      "title": "Venta de Casa con 4 Dormitorios, 2 baños",
+      "whatsappNumber": "+59891660492"
+    },
+    {
+      "id": "60002",
+      "title": "Alquiler de Apartamento en Barrio Sur de 2 Dormitorios",
+      "whatsappNumber": "+59891660492"
+    },
+    {
+      "id": "60004",
+      "title": "Venta De 2 Apartamentos En Barrio Sur - 8% De Renta ( Inversores ) Padrón Único",
+      "whatsappNumber": "+59891660492"
+    },
+    {
+      "id": "60006",
+      "title": "Casa Moderna en Carrasco",
+      "whatsappNumber": "+59891660492"
+    },
+    {
+      "id": "60007",
+      "title": "Apartamento Pocitos",
+      "whatsappNumber": "+59891660492"
+    },
+    {
+      "id": "60008",
+      "title": "Terreno en Punta del Este",
+      "whatsappNumber": "+59891660492"
+    },
+    {
+      "id": "60009",
+      "title": "Apartamento Centro",
+      "whatsappNumber": "+59891660492"
+    },
+    {
+      "id": "60010",
+      "title": "Casa en Malvín",
+      "whatsappNumber": "+59891660492"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\ttitle\twhatsappNumber\n30003\tPent House Terraza con Parrillero a metros de Suarez\t+59891660492\n30005\tApartamento en Town Park con Gran Patio y Garage\t+59891660492\n60001\tVenta de Casa con 4 Dormitorios, 2 baños\t+59891660492\n60002\tAlquiler de Apartamento en Barrio Sur de 2 Dormitorios\t+59891660492\n60004\tVenta De 2 Apartamentos En Barrio Sur - 8% De Renta ( Inversores ) Padrón Único\t+59891660492\n60006\tCasa Moderna en Carrasco\t+59891660492\n60007\tApartamento Pocitos\t+59891660492\n60008\tTerreno en Punta del Este\t+59891660492\n60009\tApartamento Centro\t+59891660492\n60010\tCasa en Malvín\t+59891660492\n",
+  "stderr": "",
+  "execution_time_ms": 102
+}

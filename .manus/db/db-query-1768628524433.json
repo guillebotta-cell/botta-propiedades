@@ -1,0 +1,26 @@
+{
+  "query": "SELECT city, COUNT(*) as count FROM properties GROUP BY city;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 46iK5oLCpCVprLX.a0a0292055b1 --database AGYtbNzECHHh6JRdtHsFoA --execute SELECT city, COUNT(*) as count FROM properties GROUP BY city;",
+  "rows": [
+    {
+      "city": "",
+      "count": "1"
+    },
+    {
+      "city": "Montevideo",
+      "count": "12"
+    },
+    {
+      "city": "Punta del Este",
+      "count": "2"
+    },
+    {
+      "city": "Canelones",
+      "count": "1"
+    }
+  ],
+  "messages": [],
+  "stdout": "city\tcount\n\t1\nMontevideo\t12\nPunta del Este\t2\nCanelones\t1\n",
+  "stderr": "",
+  "execution_time_ms": 360
+}

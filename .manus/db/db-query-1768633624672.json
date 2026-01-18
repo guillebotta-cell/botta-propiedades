@@ -1,0 +1,22 @@
+{
+  "query": "SELECT id, title, propertyType, deletedAt FROM properties WHERE title LIKE '%Chacra%' OR propertyType = 'chacra';",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 46iK5oLCpCVprLX.a0a0292055b1 --database AGYtbNzECHHh6JRdtHsFoA --execute SELECT id, title, propertyType, deletedAt FROM properties WHERE title LIKE '%Chacra%' OR propertyType = 'chacra';",
+  "rows": [
+    {
+      "id": "60017",
+      "title": "Alquiler De Chacra Con Hermosa Casa En Canelón Chico Con Piscina",
+      "propertyType": "chacra",
+      "deletedAt": "NULL"
+    },
+    {
+      "id": "60018",
+      "title": "Chacra en Canelones con Casa Principal",
+      "propertyType": "chacra",
+      "deletedAt": "2026-01-17 06:57:34"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\ttitle\tpropertyType\tdeletedAt\n60017\tAlquiler De Chacra Con Hermosa Casa En Canelón Chico Con Piscina\tchacra\tNULL\n60018\tChacra en Canelones con Casa Principal\tchacra\t2026-01-17 06:57:34\n",
+  "stderr": "",
+  "execution_time_ms": 63
+}

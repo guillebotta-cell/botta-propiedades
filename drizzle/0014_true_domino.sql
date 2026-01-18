@@ -1,0 +1,1 @@
+ALTER TABLE `properties` ADD `videoUrl` varchar(500);
